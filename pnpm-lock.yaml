@@ -29,19 +29,19 @@ importers:
         version: 5.8.2
       vite:
         specifier: ^6.4.4
-        version: 6.4.4(terser@5.39.0)
+        version: 6.4.4(terser@5.51.4)
       vite-plugin-html:
         specifier: ^3.2.2
-        version: 3.2.2(vite@6.4.4(terser@5.39.0))
+        version: 3.2.2(vite@6.4.4(terser@5.51.4))
       vite-plugin-singlefile:
         specifier: ^2.2.0
-        version: 2.2.0(rollup@4.61.0)(vite@6.4.4(terser@5.39.0))
+        version: 2.2.0(rollup@4.61.0)(vite@6.4.4(terser@5.51.4))
       vite-plugin-tauri:
         specifier: ^4.0.0
-        version: 4.0.0(@tauri-apps/cli@2.4.0)(vite@6.4.4(terser@5.39.0))
+        version: 4.0.0(@tauri-apps/cli@2.4.0)(vite@6.4.4(terser@5.51.4))
       vitest:
         specifier: ^5.0.0
-        version: 5.0.0(vite@6.4.4(terser@5.39.0))
+        version: 5.0.0(vite@6.4.4(terser@5.51.4))
       wabt:
         specifier: ^1.0.37
         version: 1.0.37
@@ -499,6 +499,11 @@ packages:
 
   acorn@8.14.1:
     resolution: {integrity: sha512-OvQ/2pUDKmgfCg++xsTX1wGxfTaszcHVcTctW4UJB4hibJx2HXxxO5UmVgyjMa+ZDsiaf5wWLXYpRWMmBI0QHg==}
+    engines: {node: '>=0.4.0'}
+    hasBin: true
+
+  acorn@8.19.0:
+    resolution: {integrity: sha512-oJlA3XiRm7Cyk6qFD2Jn8ak9B7jSy0qy00ADO3+8dpT0LSjFihQYv4C02LFCSYJV3Q37xYwwRy5m+IpIiUzqWw==}
     engines: {node: '>=0.4.0'}
     hasBin: true
 
@@ -1045,8 +1050,8 @@ packages:
     resolution: {integrity: sha512-qpCAvRl9stuOHveKsn7HncJRvv501qIacKzQlO/+Lwxc9+0q2wLyv4Dfvt80/DPn2pqOBsJdDiogXGR9+OvwRw==}
     engines: {node: '>=8'}
 
-  terser@5.39.0:
-    resolution: {integrity: sha512-LBAhFyLho16harJoWMg/nZsQYgTrg5jXOn2nCYjRUcZZEdE3qa2zb8QEDRUGVZBW4rlazf2fxkg8tztybTaqWw==}
+  terser@5.51.4:
+    resolution: {integrity: sha512-VPi1CkDvCWLGUVIToctNBG+NdHbSXwOPjHJnQ3pdB0XknaldnI76wSkAFOGxV2ZdkzOP5d6gpQ5c58XvDghRvw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -1486,18 +1491,20 @@ snapshots:
 
   '@types/estree@1.0.9': {}
 
-  '@vitest/mocker@5.0.0(vite@6.4.4(terser@5.39.0))':
+  '@vitest/mocker@5.0.0(vite@6.4.4(terser@5.51.4))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.0.0
       estree-walker: 3.0.3
       magic-string: 1.3.1
     optionalDependencies:
-      vite: 6.4.4(terser@5.39.0)
+      vite: 6.4.4(terser@5.51.4)
 
   '@vitest/spy@5.0.0': {}
 
   acorn@8.14.1: {}
+
+  acorn@8.19.0: {}
 
   ansi-regex@5.0.1: {}
 
@@ -1774,7 +1781,7 @@ snapshots:
       he: 1.2.0
       param-case: 3.0.4
       relateurl: 0.2.7
-      terser: 5.39.0
+      terser: 5.51.4
 
   human-signals@4.3.1: {}
 
@@ -2063,10 +2070,10 @@ snapshots:
     dependencies:
       has-flag: 4.0.0
 
-  terser@5.39.0:
+  terser@5.51.4:
     dependencies:
       '@jridgewell/source-map': 0.3.6
-      acorn: 8.14.1
+      acorn: 8.19.0
       commander: 2.20.3
       source-map-support: 0.5.21
 
@@ -2097,7 +2104,7 @@ snapshots:
 
   util-deprecate@1.0.2: {}
 
-  vite-plugin-html@3.2.2(vite@6.4.4(terser@5.39.0)):
+  vite-plugin-html@3.2.2(vite@6.4.4(terser@5.51.4)):
     dependencies:
       '@rollup/pluginutils': 4.2.1
       colorette: 2.0.20
@@ -2111,22 +2118,22 @@ snapshots:
       html-minifier-terser: 6.1.0
       node-html-parser: 5.4.2
       pathe: 0.2.0
-      vite: 6.4.4(terser@5.39.0)
+      vite: 6.4.4(terser@5.51.4)
 
-  vite-plugin-singlefile@2.2.0(rollup@4.61.0)(vite@6.4.4(terser@5.39.0)):
+  vite-plugin-singlefile@2.2.0(rollup@4.61.0)(vite@6.4.4(terser@5.51.4)):
     dependencies:
       micromatch: 4.0.8
       rollup: 4.61.0
-      vite: 6.4.4(terser@5.39.0)
+      vite: 6.4.4(terser@5.51.4)
 
-  vite-plugin-tauri@4.0.0(@tauri-apps/cli@2.4.0)(vite@6.4.4(terser@5.39.0)):
+  vite-plugin-tauri@4.0.0(@tauri-apps/cli@2.4.0)(vite@6.4.4(terser@5.51.4)):
     dependencies:
       '@tauri-apps/cli': 2.4.0
       fast-glob: 3.3.3
       local-pkg: 0.5.1
-      vite: 6.4.4(terser@5.39.0)
+      vite: 6.4.4(terser@5.51.4)
 
-  vite@6.4.4(terser@5.39.0):
+  vite@6.4.4(terser@5.51.4):
     dependencies:
       esbuild: 0.25.12
       fdir: 6.5.0(picomatch@4.0.7)
@@ -2136,12 +2143,12 @@ snapshots:
       tinyglobby: 0.2.17
     optionalDependencies:
       fsevents: 2.3.3
-      terser: 5.39.0
+      terser: 5.51.4
 
-  vitest@5.0.0(vite@6.4.4(terser@5.39.0)):
+  vitest@5.0.0(vite@6.4.4(terser@5.51.4)):
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/mocker': 5.0.0(vite@6.4.4(terser@5.39.0))
+      '@vitest/mocker': 5.0.0(vite@6.4.4(terser@5.51.4))
       chai: 6.2.2
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
@@ -2152,7 +2159,7 @@ snapshots:
       tinybench: 6.1.4
       tinyexec: 1.3.0
       tinyglobby: 0.2.17
-      vite: 6.4.4(terser@5.39.0)
+      vite: 6.4.4(terser@5.51.4)
       why-is-node-running: 2.3.0
     transitivePeerDependencies:
       - msw
